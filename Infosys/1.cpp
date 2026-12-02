@@ -142,14 +142,12 @@ int main()
       remcap+= H*needed- it.second;
       
    }
-   if(zeroes<remcap)
+   if(zeroes>remcap)
    {
-     cout<<stacks;
+      int leftover= zeroes-remcap;
+       stacks+= (leftover+H-1)/H;
+       cout<<stacks;
    }
-   else{
-       int leftover= zeroes-remcap;
-       leftover+= (leftover+H-1)/H;
-       cout<<stacks+leftover;
-   }
+   cout<<stacks<<endl;
     return 0;
 }
